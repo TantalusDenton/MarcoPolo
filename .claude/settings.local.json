@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite build)",
+      "Bash(timeout 5 node:*)",
+      "Bash(node --version:*)",
+      "Bash(npx:*)",
+      "Bash(timeout 8 /mnt/c/nvm4w/nodejs/node.exe:*)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}
